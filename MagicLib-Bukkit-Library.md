@@ -2,7 +2,7 @@ Magic Lib
 ---------
 
 This is a utility library used by the
-[MagicWorlds](/elBukkit/MagicPlugin/wiki/Magic-Bukkit-Plugin) plugin, or
+[MagicWorlds](/elBukkit/MagicWorlds/wiki/MagicWorlds-Bukkit-Plugin) plugin, or
 other plugins, to provide some useful functionality.
 
 This plugin does nothing on its own, but it may be required by another
