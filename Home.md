@@ -2,7 +2,7 @@ Magic Lib
 ---------
 
 This is a utility library used by the
-[MagicWorlds](/elBukkit/MagicWorlds/wiki/MagicWorlds-Bukkit-Plugin) plugin, or
+[MagicWorlds](/elBukkit/MagicWorlds/wiki/) plugin, or
 other plugins, to provide some useful functionality.
 
 This plugin does nothing on its own, but it may be required by another
@@ -19,11 +19,11 @@ Plugins Known to Use MagicLib
 -----------------------------
 
 [![Magic
-Plugin](https://lh3.googleusercontent.com/-vioMcVY7LUs/U1qJIB1cUeI/AAAAAAAAAS8/Lxxnv-9KGRc/w150-h47-no/Magic.png)](/elBukkit/MagicPlugin/wiki/Magic-Bukkit-Plugin)
+Plugin](https://lh3.googleusercontent.com/-vioMcVY7LUs/U1qJIB1cUeI/AAAAAAAAAS8/Lxxnv-9KGRc/w150-h47-no/Magic.png)](/elBukkit/MagicPlugin/wiki/)
 : Magic *provides* this library, if you have Magic installed, do not
 install MagicLib. They are redundant and may conflict.
 
-[![MagicWorlds](https://lh5.googleusercontent.com/-nWsjLZgXpmQ/U1GoyyHINtI/AAAAAAAAANI/mr6uQ8U6mOc/w150-h47-no/MagicWorlds.png)](/elBukkit/MagicWorlds/wiki/MagicWorlds-Bukkit-Plugin)
+[![MagicWorlds](https://lh5.googleusercontent.com/-nWsjLZgXpmQ/U1GoyyHINtI/AAAAAAAAANI/mr6uQ8U6mOc/w150-h47-no/MagicWorlds.png)](/elBukkit/MagicWorlds/wiki/)
 : MagicWorlds uses the Material and WeightedAverage utilities in this
 lib.
 
@@ -37,7 +37,7 @@ that require it will have access to its functionality.
 There are no commands, configuration, or any other functionality
 provided by this plugin. It is only a developer library.
 
-If you already have the [Magic](/elBukkit/MagicPlugin/Magic-Bukkit-Plugin)
+If you already have the [Magic](/elBukkit/MagicPlugin/wiki)
 plugin, you do not need (and should not download) this library. The
 MagicLib is included within the Magic plugin. It is provided here
 stand-alone in case you don't want to use Magic, but you'd like to use
